@@ -1,6 +1,12 @@
 # TECHNICAL_ARCHITECTURE (proposal, not implemented)
 
-## Decision
+## Decision (REVISED 2026-12-01 after reading Wlfiess/unstable-terrain)
+The user's terrain ships a Fabric edition AND a Paper edition on 1.21.11 / Java 21. So Fabric is viable. Two options, final choice at prototype:
+- **Option A (recommended): Fabric mod** on 1.21.11 + Fabric API, Unstable Terrain Fabric jar (standard edition), singleplayer world type `Unstable`. Wemmbu is the real local player; client-side UI, skins, fog and custom HUD are possible; the Fabric simulator maps become compatible reference/structure sources. Licensing: the Fabric source is MIT but embedded assets are unverified, so use the author's released jar unmodified.
+- **Option B: Paper plugin** + vanilla client (+ optional Terrain client mod for fog). Simpler server-side NPCs, weaker UI.
+Caveat: Fabric NPCs need own entity code (Citizens is Bukkit-only).
+
+### Original proposal (kept for reference)
 **Paper plugin (Java 21, target Minecraft 1.21.11) running as a local single-player server, vanilla client + optional resource pack.**
 
 Why: the only verified Unstable Terrain build is a server-side Paper/Purpur plugin (S1). Fabric client mods and a Paper plugin cannot share one runtime, so the gameplay layer must also be a Paper plugin. 1.21.11 / Java 21 is chosen over 26.x (Java 25) for broader plugin compatibility; this is a judgement, not tested. Re-evaluate if the user's own Terrain build targets another version.

@@ -3,6 +3,7 @@
 Honest state: **lore research has not meaningfully started.** This session verified the terrain/tooling landscape only.
 
 ## Done
+- Cloned and read Wlfiess/unstable-terrain (see WORLD_ASSET_RESEARCH section 2). Release jars still unobtained.
 - UnstableTerrain facts, license, versions (S1). Farlands plugin (S2). Candidate simulator maps found (snippets). NPC plugin options surfaced (snippets).
 
 ## Seen only via search snippets (must verify against primary sources)

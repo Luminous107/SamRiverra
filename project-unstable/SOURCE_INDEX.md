@@ -7,7 +7,7 @@ Status labels: CONFIRMED / STRONGLY INFERRED / SPECULATIVE / UNKNOWN.
 |----|--------|-----|--------------|-------------|
 | S1 | UnstableTerrain on Modrinth (author CrownTV) | https://modrinth.com/project/4iyTluiA | Modrinth API, fetched | High for plugin facts (primary) |
 | S2 | UnstableSMP Farlands on Modrinth | https://modrinth.com/mod/unstablesmp-farlands | Modrinth API, fetched | High for plugin facts (primary) |
-| S3 | github.com/Wlfiess/unstable-terrain (user-supplied) | https://github.com/Wlfiess/unstable-terrain | **NOT accessed**: HTTP 403 from the sandbox proxy; session GitHub scope is limited to this repo | n/a |
+| S3 | github.com/Wlfiess/unstable-terrain (user-supplied) | https://github.com/Wlfiess/unstable-terrain | Cloned via anonymous git read after add_repo; README/ASSETS/Paper-verification/source read. Releases/API not reachable (403) | High (primary, author docs) |
 | S4 | Unstable Universe fandom wiki: History | https://unstable-universe-mc.fandom.com/wiki/Unstable_Universe/History | Search snippet only | Fan wiki, medium |
 | S5 | Unstable Universe fandom wiki: Episode Order | https://unstable-universe-mc.fandom.com/wiki/Episode_Order | Search snippet only | Fan wiki, medium |
 | S6 | Unstable SMP fanon wiki: All Episodes & Arcs | https://unstable-smp-fanonfreewriting.fandom.com/wiki/All_Episodes_%26_Arcs_(in_order) | Search snippet only | Fan/fanon, LOW (name says fanon) |
